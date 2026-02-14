@@ -1,0 +1,99 @@
+<h1>Cadastrar empreendimento</h1>
+
+<form onsubmit="cadastrar(event)">
+
+    <label>Construtora: 
+        <input type="text" class="inputNomeConstrutora">
+    </label> 
+
+    <br><br>
+
+    <label>Tipo de imóvel: 
+        <input type="text"class="inputTipoImovel">
+    </label> 
+
+    <br><br>
+
+     <label>Forma de pagamento: 
+        <input type="text" class="inputFormaPagamento"> 
+    </label> 
+
+    <br><br>
+
+     <label>Prazo de entrega: 
+        <input type="text" class="inputPrazo"> 
+
+    </label> 
+
+        <br><br>
+
+     <label>Imóveis disponíveis: 
+        <input type="text" class="inputqntImovelEmpreendimento"> 
+    </label> 
+
+       </label> 
+
+        <br><br>
+
+     <label>Condomínio: 
+        <input type="text" class="inputCondominio"> 
+    </label> 
+
+    <br><br>
+
+    <button type="submit">Salvar</button>
+    <button type="reset">Cancelar</button>
+
+</form>
+
+<h2>Empreendimentos</h2>
+
+<table border class="tabelaEmpreendimentos">
+    <tr>
+        <td>Construtora</td>
+        <td>Tipo de imóvel</td>
+        <td>Pagamento</td>
+         <td>Prazo de entrega</td>
+        <td>Imóveis disponíveis</td>
+        <td>Condomínio</td>
+    </tr>
+
+    <tr></tr>
+
+</table>
+
+
+<script>
+
+    function cadastrar(e){
+
+        e.preventDefault()
+
+        let construtora= document.querySelector(".inputNomeConstrutora").value
+        let tipo_imovel= document.querySelector(".inputTipoImovel").value
+        let pagamento= document.querySelector(".inputFormaPagamento").value
+        let prazo= document.querySelector(".inputPrazo").value
+        let qntImovelEmpreendimento= document.querySelector(".inputqntImovelEmpreendimento").value
+        let condominio= document.querySelector(".inputCondominio").value
+
+        let conteudo = ` 
+        
+        <tr>
+    
+        <td>${construtora}</td>
+        <td>${tipo_imovel}</td>
+        <td>${pagamento}</td>
+        <td>${prazo}</td>
+        <td>${qntImovelEmpreendimento}</td>
+        <td>${condominio}</td>
+        
+        </tr>
+        
+        `
+        document.querySelector(".tabelaEmpreendimentos").innerHTML+= conteudo
+
+    }
+
+   
+
+</script>

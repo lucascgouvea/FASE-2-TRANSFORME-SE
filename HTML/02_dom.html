@@ -1,0 +1,39 @@
+<!--DOCUMENTO DE MODELO DE OBJETO (DOM)-->
+
+<H1>DOM</H1>
+<p>Manipular HTML usando Javascript</p>
+<hr>
+<p class="textoMensagem">Aqui aparecerá uma mensagem</p> <!--CLASS não aceita espaços-->
+<button onclick="trocarMensagem()">Exibir mensagem</button>
+
+<hr>
+
+
+<p class = "sol"></p>
+
+<button onclick="mensagemSol()">🌞</button>
+<button onclick="mensagemLua()">🌚</button>
+
+<script>
+
+function trocarMensagem(){
+
+    let mensagem = "Acredite nos seus sonhos 😎"
+    document.querySelector(".textoMensagem").innerHTML = mensagem <!--Precisa colocar . para o query encontrar a classe e o . pra fora do parentese para dar o comando-->
+}
+
+function mensagemSol(){
+
+        let sol = "Bom dia!"
+        document.querySelector(".sol").innerHTML = sol
+
+}
+
+function mensagemLua(){
+
+        let lua = "Boa noite!"
+        document.querySelector(".sol").innerHTML = lua
+
+}
+
+</script>

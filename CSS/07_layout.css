@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&display=swap');
+
+body {
+      font-family: "Roboto Slab", serif;
+     color: #444444;
+      background-color: #f5f5f5;
+      margin: 50px;
+      
+}
+
+.menuSuperior { 
+
+    background-color: #ffffff;
+    margin: 30px 0px; 
+    padding: 50px;
+    border-radius: 15px;
+    box-shadow: 5px 5px 20px #CCC;
+    text-align: center;
+}
+
+.menuSuperiorBotao{
+
+    background-color: #6934e6;
+    color: #fff;
+    text-decoration: none;
+    padding: 7px 25px;
+    border-radius: 5px;
+    margin: 10px;
+}
+
+.menuSuperiorBotao:hover{
+       background-color: #432686;
+       transform: rotate(90);
+       transition: 0.3s;
+}
+
+.card{
+
+    background-color: #FFF;
+    width: 275px;
+    text-align: center;
+    padding: 20px;
+
+}
+
+.cardBotao{
+
+    background-color: #28A745;
+    border: none;
+    width: 100%;
+    padding: 25px;
+
+}

@@ -1,0 +1,24 @@
+<h1>Criar elementos</h1>
+<p>Criar HTML pelo Javascript</p>
+
+
+<input placeholder="Digite um item" class="inputItem"/>
+<button onclick="criar()">Adicionar à lista</button>
+
+<ul class="listaCompras">
+
+    <li>Pão</li>
+    <li>Manteiga</li>
+
+</ul>
+
+<script>
+
+function criar (){
+
+    let item = document.querySelector(".inputItem").value
+    document.querySelector(".listaCompras").innerHTML += "<li>"+item+"</li>"
+
+}
+
+</script>

@@ -1,0 +1,35 @@
+<h1>INPUTS</h1>
+<p>Como criar campos de interação com o usuário.</p>
+<hr/>
+
+<form onsubmit="salvar()"> <!-- para controlas os campos de input-->
+    
+    <p>Digite seu nome:</p>
+    
+    <input class="inputNome" type="text" minlength="3" required> <!--Para criar campos preenchíveis pelo usuário-->
+    
+    <p>Digite sua senha</p>
+    <input type="password" class="inputSenha" required/> <!--comando ctrl+espaço para abrir lista de opções da função type-->
+    <br/>
+    <br/>
+    <button>Salvar</button>
+
+
+</form>
+
+<script>
+
+    function salvar (){
+        let nome = document.querySelector(".inputNome").value <!--VALUE é para buscar o conteúdo de um input-->
+        alert("Seja bem-vindo", +nome)
+
+        let senha = document.querySelector(".inputSenha").value
+
+        if(senha == "123"){
+            alert("Logado com sucesso")
+        } else {
+            alert("Senha incorreta.")
+        }        
+    }
+
+</script>

@@ -1,0 +1,60 @@
+<form onsubmit="mostrarDados(event)">
+
+        <p>Nome completo:</p>
+        <input minlength="10" required class="nome" type="text">
+
+        <p>E-mail:</p>
+        <input required class="email" type="email">
+
+        <p>Idade:</p>
+        <input required type="number">
+
+        <p>Data de nascimento:</p>
+        <input required class="dataNascimento" type="date">
+
+        <p>Telefone:</p>
+        <input required class="telefone" type="tel">
+
+        <p>Estado:</p>
+        <select required class="estado">
+            <option>Selecione</option>
+            <option>São Paulo</option>
+            <option>Rio de Janeiro</option>
+            <option>Minas Gerais</option>
+            <option>Outro</option>
+        </select>
+
+        <p>Observações:</p>
+        <textarea class="observacoes" rows="4" cols="40"></textarea>
+
+        <p></p>
+        <input type="submit" value="Cadastrar">
+
+    </form>
+
+    <script>
+function mostrarDados(e) {
+e.preventDefault()
+    // Inputs simples
+    let nome = document.querySelector(".nome").value;
+    let email = document.querySelector(".email").value;
+    let nascimento = document.querySelector(".dataNascimento").value;
+    let telefone = document.querySelector(".telefone").value;
+
+    // Select
+    let estado = document.querySelector(".estado").value;
+
+    // Textarea
+    let observacoes = document.querySelector(".observacoes").value;
+
+    // Montando o texto
+    let mensagem =
+        "Nome: " + nome + "\n" +
+        "Email: " + email + "\n" +
+        "Telefone: " + telefone + "\n" +
+        "Estado: " + estado + "\n" +
+        "Observações: " + observacoes + "\n"
+
+    alert(mensagem);
+}
+</script>

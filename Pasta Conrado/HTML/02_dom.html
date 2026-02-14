@@ -1,0 +1,32 @@
+<h1>DOM</h1>
+<p>Manipular HTML usando Javascript</p>
+<hr/>
+
+<p class="textoMensagem" ></p>
+<button onclick="trocarMensagem()" >Trocar mensagem</button>
+
+<hr/>
+
+<p class="textoBonito"></p>
+<button onclick="bomDia()" >🌞</button>
+<button onclick="boaNoite()">🌙</button>
+
+<script>
+
+    function trocarMensagem(){
+
+        let mensagem = "Acredite nos seus sonhos!"
+        document.querySelector(".textoMensagem").innerHTML = mensagem
+        
+    }
+    
+    function bomDia(){
+        let mensagem = "Bom dia!"   
+        document.querySelector(".textoBonito").innerHTML = mensagem
+    }
+    function boaNoite(){
+        let mensagem = "Boa noite 🛌"   
+        document.querySelector(".textoBonito").innerHTML = mensagem
+    }
+
+</script>

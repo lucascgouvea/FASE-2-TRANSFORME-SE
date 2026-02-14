@@ -1,0 +1,46 @@
+<form onsubmit="cadastrar()">
+<p>Nome completo</p>
+<input class = "inputNome">
+<br>
+<p>E-mail</p>
+<input type="email" class = "inputEmail">
+<br>
+<p>Idade</p>
+<input type="number" class="inputIdade">
+<p>Data de nascimento</p>
+<input type="date" class="inputNascimento">
+<p>Telefone</p>
+<input type="tel" class="inputTelefone">
+<p>Estado</p>
+<select name="estado" class="inputEstado"> 
+    <option value="ac">Acre</option> 
+    <option value="al">Alagoas</option> 
+    <option value="am">Amazonas</option>
+</select>
+ <p>Observações</p>
+<textarea id="observacao" name="observacao" rows="4" cols="50" class="inputObservacoes"></textarea>
+<br><br>
+<button>Cadastrar</button>
+
+</form>
+
+<script>
+
+    function cadastrar (){
+
+        let nome = document.querySelector(".inputNome").value 
+        let email = document.querySelector(".inputEmail").value 
+        let idade = document.querySelector(".inputIdade").value
+        let nascimento = document.querySelector(".inputNascimento").value
+        let telefone = document.querySelector(".inputTelefone").value
+        let observacoes = document.querySelector(".inputObservacoes").value
+
+        let cadastro = nome+email+idade+nascimento
+        alert("Nome:"+nome +"\nE-mail: "+email + "\nIdade: "+idade + 
+        "\nData de nascimento: " + nascimento + "\nTelefone: "+ telefone +"\nEstado: " 
+        + "Observações: "+observacoes)
+
+    }
+
+
+</script>

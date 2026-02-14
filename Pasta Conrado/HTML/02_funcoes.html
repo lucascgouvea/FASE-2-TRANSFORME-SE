@@ -1,0 +1,36 @@
+<h1>Funções!</h1>
+<p>Como criar funções em Javascript e misturar com HTML</p>
+<button onclick="mostrarMensagem()" >Mostrar mensagem</button>
+<button onclick="mostrarSalario()" >Mostrar salário</button>
+<button onclick="outraMensagem()">Mostrar outra mensagem</button>
+
+
+<script>
+    
+    function outraMensagem(){
+        let nome = prompt("Digite o seu nome:")
+
+        if( nome == null || nome == "" || nome.length <= 2 ){
+            alert("O nome não pode ser vazio...")
+            outraMensagem()
+            return
+        }
+
+        alert("Seja bem-vindo(a), "+nome)
+
+    }
+
+    function mostrarMensagem(){
+        let usuario = "Astolfo"
+        alert("Seja bem-vinde, "+usuario)
+    }
+
+    function mostrarSalario(){
+        let salario = 1500
+        let bonus = 200
+        let inss = 30
+        let total = salario + bonus - inss
+        alert("O salário é R$"+salario+" e o bonus é R$"+bonus+".\nPorém será descontado R$"+inss+" do INSS.\n\nTotal a receber: R$"+total)
+    }
+    
+</script>

@@ -1,0 +1,20 @@
+body{
+    text-align: center;
+    background-color: rgb(226, 223, 228);
+    font-family: 'arial';
+}
+
+
+p{
+    color: blue; 
+}
+
+h1{
+    color: brown;
+    text-align: center;
+    background-color: yellow;
+}
+
+.textotime{
+    color: black;
+}

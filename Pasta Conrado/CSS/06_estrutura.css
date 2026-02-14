@@ -1,0 +1,19 @@
+body{
+    text-align: center; /* aqui é um comentário */
+    background-color: papayawhip;
+    font-family: arial;
+}
+
+p{
+    color: blue;
+}
+
+h1{
+    color: red;
+    background-color: yellow;
+    text-align: right;
+}
+
+.textoDestaque{
+    color: orange;
+}
